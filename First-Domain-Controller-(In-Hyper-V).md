@@ -12,11 +12,11 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
 1. In right pane, click Virtual Switch Manager...
 1. In Virtual Switch Manager window:
 
-   1. Select New virtual network switch
-   1. Select External, the click create Virtual switch
-   1. Give the virtual switch a name....such as external network
-   1. select the wireless external network
-   1. Click Apply. (this may interrupt internet connectivity for a short bit)
+  1. Select New virtual network switch
+  1. Select External, the click create Virtual switch
+  1. Give the virtual switch a name....such as external network
+  1. select the wireless external network
+  1. Click Apply. (this may interrupt internet connectivity for a short bit)
 
 Create Hyper-V Virtual Machine using these settings.
 
