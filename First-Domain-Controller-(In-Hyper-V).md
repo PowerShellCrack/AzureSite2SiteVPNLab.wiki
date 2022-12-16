@@ -43,15 +43,15 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
 1. If prompted to boot from CD click any key. This can be difficult to catch. try pressing Action-->Reset. Then once prompted click Reset, then immediately click within the black window with mouse and then hit any key to start booting from ISO
 1. When boot to install screen
 
-1. Click Next
-1. Click Install Now
-1. Type in Serial Key
-1. Select Windows Server 2019 Datacenter (Desktop Experience)
-1. Accept EULA
-1. Click Custom: Install Windows Only
-1. Highlight the Unallocated space, click next
-1. The installation can take some time. 
-1. When complete it will ask for local admin password; type in a password
+   1. Click Next
+   1. Click Install Now
+   1. Type in Serial Key
+   1. Select Windows Server 2019 Datacenter (Desktop Experience)
+   1. Accept EULA
+   1. Click Custom: Install Windows Only
+   1. Highlight the Unallocated space, click next
+   1. The installation can take some time. 
+   1. When complete it will ask for local admin password; type in a password
 1. Done
 
 ## Setting up Domain controller Role
