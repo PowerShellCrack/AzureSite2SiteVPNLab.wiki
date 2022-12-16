@@ -26,8 +26,8 @@ Besides Microsoft documentation and LinkedIn Learning, there are tons of content
 * [Intune Training Podcast](https://www.youtube.com/channel/UCfmMlhX5TW8cicxHw6ExYVA) 
 
 ## Design
-The below shows a visual of what your lab would look like.
-
+The below shows a visual of what your lab could look like.
+![](https://github.com/PowerShellCrack/AzureSite2SiteVPNLab/blob/master/.images/concept.png)
 
 ## Pages
 * [Overview](Overview)
