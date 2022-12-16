@@ -5,7 +5,7 @@ This checklist is to be used during the networking configuration. Values that ar
 Name|Values|Comment
 --|--|--
 Lab Name|Lab	
-Domain Name|<your own domain>|It is best to create a unique domain, DON'T use [contoso.com](http://contoso.com/)  is you plan on connecting it to Azure AD
+Domain Name|<your own domain>|It is best to create a unique domain
 Azure Hub Name|Lab-Hub-Subnet1	
 Azure Hub CIDR|10.10.0.0/16	
 Azure Hub Subnet 1|10.10.0.0/24|Specify a space within Hub's CIDR
