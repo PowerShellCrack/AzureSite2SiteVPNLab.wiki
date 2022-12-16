@@ -11,7 +11,6 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
 1. Open Hyper-V Manager
 1. In right pane, click Virtual Switch Manager...
 1. In Virtual Switch Manager window:
-
    1. Select New virtual network switch
    1. Select External, the click create Virtual switch
    1. Give the virtual switch a name....such as external network
@@ -28,21 +27,17 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
    1. Network: Connect to External network. (the one you created earlier)
    1. Virtual Hard Disk: 120 GB
    1. Installation an Operating system from bootable CD/ROM
-
    1. Select Image. Browse to the Server 2019 ISO downloaded earlier
 1. Right click new machine and click Settings
    1. Navigate to Processor
-
    1. Change to 2 processors
    1. Navigate to Checkpoints
-
    1. Uncheck Enable Checkpoints
 1. Click OK
 1. Right click new machine and click Connect
 1. When window opens click the power button or Start
 1. If prompted to boot from CD click any key. This can be difficult to catch. try pressing Action-->Reset. Then once prompted click Reset, then immediately click within the black window with mouse and then hit any key to start booting from ISO
 1. When boot to install screen
-
    1. Click Next
    1. Click Install Now
    1. Type in Serial Key
