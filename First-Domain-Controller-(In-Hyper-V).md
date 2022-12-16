@@ -12,48 +12,47 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
 1. In right pane, click Virtual Switch Manager...
 1. In Virtual Switch Manager window:
 
-  1. Select New virtual network switch
-  1. Select External, the click create Virtual switch
-  1. Give the virtual switch a name....such as external network
-  1. select the wireless external network
-  1. Click Apply. (this may interrupt internet connectivity for a short bit)
+   1. Select New virtual network switch
+   1. Select External, the click create Virtual switch
+   1. Give the virtual switch a name....such as external network
+   1. select the wireless external network
+   1. Click Apply. (this may interrupt internet connectivity for a short bit)
 
-Create Hyper-V Virtual Machine using these settings.
+## Create Hyper-V Virtual Machine using these settings.
 
-Expand Hyper-V Manager
-Right click computer name --> New \ Virtual Machine
-Give it a name that reflectsyour lab name (eg. LAB-DC1)
-Generation: 2
-Assign Memory: 4096mb with Dynamic Memory off
-Network: Connect to External network. (the one you created earlier)
-Virtual Hard Disk: 120 GB
-Installation an Operating system from bootable CD/ROM
+1. Expand Hyper-V Manager
+1. Right click computer name --> New \ Virtual Machine
+   1. Give it a name that reflectsyour lab name (eg. LAB-DC1)
+   1. Generation: 2
+   1. Assign Memory: 4096mb with Dynamic Memory off
+   1. Network: Connect to External network. (the one you created earlier)
+   1. Virtual Hard Disk: 120 GB
+   1. Installation an Operating system from bootable CD/ROM
 
-Select Image. Browse to the Server 2019 ISO downloaded earlier
-Right click new machine and click Settings
-Navigate to Processor
+   1. Select Image. Browse to the Server 2019 ISO downloaded earlier
+1. Right click new machine and click Settings
+   1. Navigate to Processor
 
-Change to 2 processors
-Navigate to Checkpoints
+   1. Change to 2 processors
+   1. Navigate to Checkpoints
 
-Uncheck Enable Checkpoints
-Click OK
-Right click new machine and click Connect
-When window opens click the power button or Start
-If prompted to boot from CD click any key. This can be difficult to catch. try pressing Action-->Reset. Then once prompted click Reset, then immediately click within the black window with mouse and then hit any key to start booting from ISO
-When boot to install screen
+   1. Uncheck Enable Checkpoints
+1. Click OK
+1. Right click new machine and click Connect
+1. When window opens click the power button or Start
+1. If prompted to boot from CD click any key. This can be difficult to catch. try pressing Action-->Reset. Then once prompted click Reset, then immediately click within the black window with mouse and then hit any key to start booting from ISO
+1. When boot to install screen
 
-Click Next
-Click Install Now
-Type in Serial Key
-Select Windows Server 2019 Datacenter (Desktop Experience)
-Accept EULA
-Click Custom: Install Windows Only
-Highlight the Unallocated space, click next
-The installation can take some time. 
-When complete it will ask for local admin password; type in a password
-Done
+1. Click Next
+1. Click Install Now
+1. Type in Serial Key
+1. Select Windows Server 2019 Datacenter (Desktop Experience)
+1. Accept EULA
+1. Click Custom: Install Windows Only
+1. Highlight the Unallocated space, click next
+1. The installation can take some time. 
+1. When complete it will ask for local admin password; type in a password
+1. Done
 
-Setting up Domain controller
+## Setting up Domain controller Role
 
-Let me know when the above is complete and working before I continue. 
