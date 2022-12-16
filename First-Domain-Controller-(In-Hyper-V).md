@@ -54,5 +54,27 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
    1. When complete it will ask for local admin password; type in a password
 1. Done
 
-## Setting up Domain controller Role
+## Installing Domain controller Role
+1. Log into new server
+1. Server manager will launch
+1. Click Local server on Left
+   1. Click on Computer Name 
+   1. On popup click Change. 
+   1. Set the name to same as Virtual Machine Name (eg. LAB-DC1)
+   1. Click ok then Reboot Now
+1. Log back into server
+1. When server manager launches, Click Manage-->Add Roles and Features
+   1. Under server Roles, check Active Directory Domain Services
+   1. Click Add Features on popup
+1. Click Next through each window
+1. Click Install. 
+1. Click Close when complete
+1. In Server Manager, you will see a Flag with a Warning symbol next to it. Click it and select _Promote this server to a domain controller_
+> If you do not see this, close Server Manager and reopen it. 
 
+## Setting up First Domain Controller
+1. At the Promote DC screen, Select add a new forest
+1. Provide a root domain name (Eg. mylab.com)
+1. Make all functional levels are at Windows Server 2016
+1. Check Domain Name System (DNS) Server
+1. Check Global Catalog (GC)
