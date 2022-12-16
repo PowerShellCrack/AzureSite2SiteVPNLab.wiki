@@ -1,0 +1,1 @@
+**RESOURCE**: <https://learn.microsoft.com/en-us/windows-server/remote/remote-access/vpn/always-on-vpn/deploy/vpn-deploy-ras>
