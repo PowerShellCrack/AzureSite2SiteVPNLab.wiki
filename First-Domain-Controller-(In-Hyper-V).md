@@ -4,7 +4,7 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
 ## Prep software
 
 * Download a Windows Server 2019 from [my visual studio](https://my.visualstudio.com/Downloads?q=Windows%20Server%202019%20(updated%20Nov%202022)&pgroup=)
-* Copy Windows Server 2019 Datacenter, and versions 1903, 1909, 2004, and 20H2 - Retail Key to test file
+* Copy _Windows Server 2019 Datacenter, and versions 1903, 1909, 2004, and 20H2 - Retail_ Key to test file
 
 ## Prep Hyper-V network
 
@@ -12,7 +12,7 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
 1. In right pane, click Virtual Switch Manager...
 1. In Virtual Switch Manager window:
 
-1. > > Select New virtual network switch
+a. Select New virtual network switch
 1. > > Select External, the click create Virtual switch
 1. > > Give the virtual switch a name....such as external network
 1. > > select the wireless external network
