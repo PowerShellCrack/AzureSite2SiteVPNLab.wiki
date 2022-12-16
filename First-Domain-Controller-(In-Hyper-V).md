@@ -67,14 +67,27 @@ The first domain controller will be create in Hyper-V. Ensure the network is set
    1. Under server Roles, check Active Directory Domain Services
    1. Click Add Features on popup
 1. Click Next through each window
-1. Click Install. 
+1. Click Install. 
 1. Click Close when complete
-1. In Server Manager, you will see a Flag with a Warning symbol next to it. Click it and select _Promote this server to a domain controller_
-> If you do not see this, close Server Manager and reopen it. 
+1. Open Command prompt
+   1. Run command: **ipconfig**
+   1. Keep command window open
+   1. Run command: ncpa.cpl
+1. Right click the Network Interface-->properties
+   1. Highlight Internet protocol Version 4 (TCP/IPv4)
+   1. Click Properties
+   1. Select _Use the following IP addresses_
+   1. Set each entry to what is displayed in command window
+   1. Set Preferred DNS server to Server's IPv4
 
 ## Setting up First Domain Controller
+1. In Server Manager, you will see a Flag with a Warning symbol next to it. Click it and select _Promote this server to a domain controller_
 1. At the Promote DC screen, Select add a new forest
 1. Provide a root domain name (Eg. mylab.com)
+> Must be as full qualified domain (eg. <second level domain>.<top level domain>)
 1. Make all functional levels are at Windows Server 2016
 1. Check Domain Name System (DNS) Server
 1. Check Global Catalog (GC)
+1. Provide recovery password
+1. Click all the way through.
+> During Prerequisites check, there may be warnings. make sure there are not errors though!
